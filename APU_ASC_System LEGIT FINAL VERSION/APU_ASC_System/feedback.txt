@@ -1,0 +1,10 @@
+cust1,Technician,Very fast service
+cust2,Counter Staff,Friendly communication
+cust3,Technician,Oil change was completed quickly
+cust4,Manager,System is easy to use
+cust5,Technician,Technician explained everything clearly
+cust6,Counter Staff,Appointment process was smooth
+cust1,Technician,Major service completed professionally
+cust2,Manager,Waiting area was comfortable
+cust3,Technician,Brake service was excellent
+cust5,Counter Staff,Payment process was fast

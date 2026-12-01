@@ -1,0 +1,10 @@
+Normal,60.0
+Major,150
+Engine Repair,300
+Tyre Change,80
+Battery Service,120
+Oil Change,60
+Brake Service,140Car Wash,60.0
+add service,60.0
+car wash,60.0
+car repair,100.0

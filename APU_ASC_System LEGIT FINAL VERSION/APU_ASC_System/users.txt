@@ -1,0 +1,14 @@
+admin,1234,Manager
+manager2,2222,Manager
+staff1,1234,CounterStaff
+staff2,2233,CounterStaff
+staff3,3344,CounterStaff
+tech1,1234,Technician
+tech2,5678,Technician
+tech3,9999,Technician
+tech4,1111,Technician
+cust1,1234,Customer
+cust2,2222,Customer
+cust4,4444,Customer
+cust5,5555,Customer
+cust6,6666,Customerstaff5,0000,CounterStaff

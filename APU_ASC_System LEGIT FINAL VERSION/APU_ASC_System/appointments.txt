@@ -1,0 +1,10 @@
+A1002,cust2,Major,tech2,ASSIGNED,150
+A1003,cust3,Oil Change,tech1,PAID,60
+A1004,cust4,Tyre Change,tech3,PAID,80
+A1005,cust5,Battery Service,tech4,PAID,120
+A1006,cust2,Brake Service,tech2,ASSIGNED,140
+A1007,cust6,Engine Repair,tech1,PAID,300
+A1008,cust1,Major,tech3,PAID,150
+A1009,cust3,Normal,tech4,ASSIGNED,50
+A1010,cust5,Oil Change,tech2,COMPLETED,60
+A1780646428576,cust1,Brake Service,tech1,PENDING,70RM
